@@ -1,1 +1,1 @@
-Welcome to the backbone_youscene wiki!
+* 悩んだところとどう対応したかをメモしていきます
